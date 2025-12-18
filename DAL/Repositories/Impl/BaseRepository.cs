@@ -40,4 +40,3 @@ namespace Monitoring.DAL.Repositories.Impl
         }
     }
 }
-

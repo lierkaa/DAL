@@ -15,4 +15,3 @@ namespace Monitoring.DAL.Repositories.Interfaces
         void Delete(int id);
     }
 }
-

@@ -16,4 +16,3 @@ namespace Monitoring.DAL.Repositories.Impl
         public SamplePackageRepository(DbContext context) : base(context) { }
     }
 }
-

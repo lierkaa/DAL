@@ -17,3 +17,4 @@ namespace Monitoring.DAL.Entities
         public SensorUnit SensorUnit { get; set; }
     }
 }
+ 

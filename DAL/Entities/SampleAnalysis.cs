@@ -16,3 +16,4 @@ namespace Monitoring.DAL.Entities
         public SamplePackage SamplePackage { get; set; }
     }
 }
+ 

@@ -19,4 +19,3 @@ namespace Monitoring.DAL.Entities
         public ICollection<MonthlySummary> MonthlySummaries { get; set; }
     }
 }
-

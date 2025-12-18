@@ -16,4 +16,3 @@ namespace Monitoring.DAL.Entities
         public StationNode StationNode { get; set; }
     }
 }
-

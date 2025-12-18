@@ -13,4 +13,3 @@ namespace Monitoring.DAL.Entities
         public string Category { get; set; }
     }
 }
-

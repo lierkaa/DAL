@@ -13,3 +13,4 @@ namespace Monitoring.DAL.Entities
         public double MaxValue { get; set; }
     }
 }
+

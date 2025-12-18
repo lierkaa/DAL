@@ -16,4 +16,3 @@ namespace Monitoring.DAL.Repositories.Impl
         public MonthlySummaryRepository(DbContext context) : base(context) { }
     }
 }
-

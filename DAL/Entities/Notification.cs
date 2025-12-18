@@ -14,3 +14,4 @@ namespace Monitoring.DAL.Entities
         public bool IsRead { get; set; }
     }
 }
+ 

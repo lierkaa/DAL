@@ -12,4 +12,3 @@ namespace Monitoring.DAL.Repositories.Interfaces
     {
     }
 }
-

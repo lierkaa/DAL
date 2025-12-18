@@ -37,4 +37,3 @@ namespace Monitoring.DAL.EF
         }
     }
 }
-

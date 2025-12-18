@@ -27,4 +27,3 @@ namespace Monitoring.DAL.EF
         public DbSet<Notification> Notifications { get; set; }
     }
 }
-

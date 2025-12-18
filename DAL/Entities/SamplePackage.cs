@@ -18,4 +18,3 @@ namespace Monitoring.DAL.Entities
         public ICollection<SampleAnalysis> Analyses { get; set; }
     }
 }
-
